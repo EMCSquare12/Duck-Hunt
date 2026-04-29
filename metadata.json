@@ -1,0 +1,5 @@
+{
+  "name": "Voxel Duck Hunt",
+  "description": "A voxel-style Duck Hunt game controlled by hand gestures using your camera.",
+  "requestFramePermissions": ["camera"]
+}
